@@ -1,0 +1,16 @@
+# Sistema
+.DS_Store
+Thumbs.db
+*.log
+
+# Assets de trabajo no usados en el juego
+assets/images/dino.png
+assets/images/dino_sprite.png
+assets/images/dino_sprite_sheet.png
+assets/images/fondo_juego.png
+assets/images/fondo_scroll.png
+assets/images/fondo_scroll_juego.png
+
+# Archivos internos de desarrollo
+CLAUDE.md
+MEMORY.md

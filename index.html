@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>DinoQuiz</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="gameCanvas"></canvas>
+
+        <!-- Pantalla de inicio -->
+        <div id="start-screen" class="screen">
+            <div class="start-content">
+                <h1 class="game-title">DINO<br>QUIZ</h1>
+                <div class="max-score-display">
+                    Tu mejor puntuación: <span id="start-max-score">0</span>
+                </div>
+                <button id="btn-play" class="btn btn-primary">¡JUGAR!</button>
+                <button id="btn-mute-start" class="btn btn-secondary">
+                    <span id="mute-icon-start">🔊</span> Sonido
+                </button>
+                <button id="btn-reset-q" class="btn btn-tertiary">Reiniciar preguntas</button>
+            </div>
+        </div>
+
+        <!-- HUD durante el juego -->
+        <div id="hud" class="screen hidden">
+            <div class="hud-top">
+                <div class="hud-left">
+                    <div id="hud-level">Nivel 1</div>
+                    <div id="hud-score">Puntos: 0</div>
+                </div>
+                <div class="hud-right">
+                    <div id="hud-obstacles">0 / 8</div>
+                    <div id="hud-lives"></div>
+                </div>
+            </div>
+            <div class="hud-buttons">
+                <button id="btn-pause" class="btn-icon-hud">⏸</button>
+                <button id="btn-mute-game" class="btn-icon-hud">🔊</button>
+            </div>
+        </div>
+
+        <!-- Pantalla de pausa -->
+        <div id="pause-screen" class="screen hidden">
+            <div class="pause-content">
+                <h2>PAUSA</h2>
+                <button id="btn-resume" class="btn btn-primary">▶ CONTINUAR</button>
+                <button id="btn-home-pause" class="btn btn-secondary">INICIO</button>
+            </div>
+        </div>
+
+        <!-- Modal de pregunta -->
+        <div id="question-modal" class="screen hidden">
+            <div class="modal-overlay">
+                <div class="modal-box">
+                    <img id="modal-dino-img" src="assets/images/dino_pensativo.png" alt="dino">
+                    <p id="modal-question"></p>
+                    <div id="modal-options"></div>
+                    <div id="modal-result" class="hidden">
+                        <p id="modal-result-text"></p>
+                        <button id="btn-continue" class="btn btn-primary">Continuar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Pantalla de Game Over -->
+        <div id="gameover-screen" class="screen hidden">
+            <div class="gameover-content">
+                <h2>GAME OVER</h2>
+                <p>Puntuación: <span id="go-score">0</span></p>
+                <p>Mejor: <span id="go-max">0</span></p>
+                <button id="btn-restart" class="btn btn-primary">JUGAR DE NUEVO</button>
+                <button id="btn-home" class="btn btn-secondary">INICIO</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
